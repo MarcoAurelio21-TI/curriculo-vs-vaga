@@ -15,17 +15,17 @@ from utils.pdf_reader import extrair_texto_pdf
 from utils.ai_analyzer import analisar_curriculo
 
 # ---------------------------------------------------------------------------
-# Configuração da página
+# Configuração da página (usa a logo como ícone da aba do navegador)
 # ---------------------------------------------------------------------------
 st.set_page_config(
     page_title="Currículo x Vaga",
-    page_icon="📄",
+    page_icon="logo.png",
     layout="centered",
     initial_sidebar_state="collapsed",
 )
 
 # ---------------------------------------------------------------------------
-# CSS leve para reforçar o dark mode (opcional e não invasivo)
+# CSS leve para reforçar o dark mode e alinhar o cabeçalho
 # ---------------------------------------------------------------------------
 st.markdown(
     """
@@ -38,9 +38,16 @@ st.markdown(
 )
 
 # ---------------------------------------------------------------------------
-# Cabeçalho
+# Cabeçalho com a logo ao lado do título
 # ---------------------------------------------------------------------------
-st.title("📄 Currículo x Vaga")
+col_logo, col_titulo = st.columns([1, 4], vertical_alignment="center")
+
+with col_logo:
+    st.image("logo.png", width=95)
+
+with col_titulo:
+    st.title("Currículo x Vaga")
+
 st.markdown(
     "Envie seu currículo em **PDF** e cole a descrição da vaga. "
     "A IA vai estimar sua **compatibilidade (match)**, listar **pontos fortes**, "

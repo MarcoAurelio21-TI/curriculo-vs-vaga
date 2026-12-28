@@ -1,4 +1,8 @@
-# 📄 Currículo x Vaga — Analisador de Currículos com IA
+<p align="center">
+  <img src="logo.png" alt="Logo Currículo x Vaga" width="140">
+</p>
+
+# Currículo x Vaga — Analisador de Currículos com IA
 
 Uma aplicação web desenvolvida em Python que utiliza Inteligência Artificial para comparar um currículo (em formato PDF) com a descrição de uma vaga de emprego, gerando uma análise estratégica focada em sistemas **ATS (Applicant Tracking Systems)** e sugestões práticas de otimização.
 
@@ -82,6 +86,7 @@ curriculo-vs-vaga/
 ├── .gitignore              # Lista de arquivos/pastas ignorados pelo Git
 ├── app.py                  # Interface principal da aplicação em Streamlit
 ├── LICENSE                 # Licença do projeto
+├── logo.png                # Logo do projeto
 ├── README.md               # Documentação completa do projeto
 └── requirements.txt        # Lista de dependências Python
 ```
@@ -94,6 +99,7 @@ curriculo-vs-vaga/
 - **`.streamlit/secrets.toml`:** armazena localmente a sua chave da API no formato nativo do Streamlit.
 - **`.env.example`:** serve como guia de quais variáveis de ambiente o projeto precisa para rodar.
 - **`requirements.txt`:** permite instalar todas as bibliotecas necessárias com um único comando.
+- **`logo.png`:** identidade visual usada no cabeçalho da aplicação e no topo deste README.
 
 > As pastas `.venv/`, `.git/` e `utils/__pycache__/` existem apenas localmente para ambiente virtual, controle de versão e cache do Python, sendo ignoradas pelo `.gitignore`.
 
@@ -183,7 +189,7 @@ O navegador abrirá automaticamente em `http://localhost:8501`.
 
 Você pode colocar este app no ar gratuitamente para compartilhar no seu portfólio ou LinkedIn:
 
-1. Suba o projeto para um repositório **público** no seu GitHub (confirme antes que `.streamlit/secrets.toml`, `.env` e `.venv/` estão listados no `.gitignore`).
+1. Suba o projeto para um repositório **público** no seu GitHub (confirme antes que `.streamlit/secrets.toml`, `.env` e `.venv/` estão listados no `.gitignore`, e que `logo.png` foi enviado junto).
 2. Acesse o **[Streamlit Community Cloud](https://share.streamlit.io/)** e faça login com sua conta do GitHub.
 3. Clique em **New app**, selecione o repositório `curriculo-vs-vaga` e defina `app.py` como o arquivo principal (*Main file path*).
 4. Clique em **Advanced settings**, vá em **Secrets** e cole:
@@ -205,6 +211,7 @@ GEMINI_API_KEY = "sua_chave_gratuita_aqui"
 | **`streamlit` não reconhecido** | Ambiente virtual não ativado | Certifique-se de que o `.venv` está ativado (prefixo `(.venv)` no terminal) antes de rodar. |
 | **Limite de requisições atingido (429)** | Quota do free tier excedida | Aguarde alguns segundos/minutos e tente novamente. |
 | **Erro 404 / modelo não encontrado** | Modelo descontinuado para novas chaves | Atualize o `google-genai` (`pip install --upgrade "google-genai>=2.3.0"`) e use um modelo disponível no free tier, como `gemini-3.5-flash-lite`. |
+| **Logo não aparece** | Arquivo ausente ou nome diferente | Confirme que a imagem está na raiz do projeto com o nome exato `logo.png`. |
 
 ---
 
